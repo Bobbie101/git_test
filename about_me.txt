@@ -1,0 +1,4 @@
+Name: Bobbie Will
+City: Toronto
+Currently learning: Git and GitHub with The Odin Project
+Learning how to use git 
